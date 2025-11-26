@@ -1,4 +1,4 @@
-# методы жизненого цикла компонента
+<!-- # методы жизненого цикла компонента
 
 жизненный цикл компоонена включает в себя 4 фазы:
 
@@ -37,8 +37,8 @@ componentDidUpdate()  ------
 метод
 
 componentWillUnMoount()   +++++
+ -->
 
--->
 
 <h1 align="center">Hi there, I'm <a href="#" target="_blank">IRINA!</a>
 <hr>
@@ -65,7 +65,7 @@ Timer - позволяет с легкостью отслеживать врем
 ## Использование
 Установите с помощью команды:
 ```sh
-git clone https://github.com/bolganova-i/timer-two.git
+git clone https://github.com/bolganova-avi/timer-two.git
 ```
 ## Статус разработки
 Завершена 
